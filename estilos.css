@@ -1,0 +1,403 @@
+*{
+     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:"Exo 2", sans-serif;
+}
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    background: linear-gradient( to right, rgb(36, 36, 36), #1c1f25);
+    overflow-x: hidden;
+}
+.titulo{
+margin: 20px 50px;
+display: flex;
+gap: 20px;
+}
+.til{
+color: coral;
+font-size: 37px;
+text-shadow: -1px 1px 3px rgb(128, 83, 63) ;
+}
+
+.bus{
+position: fixed;
+right: 30px;
+top: 50px;
+
+}
+.in{
+    width: 150px;
+    height: 25px;
+    border-radius: 6px;
+    padding: 5px;
+    transition: all 0.9s ease;
+    box-shadow: -3px 2px 1px rgb(146, 135, 126);
+}
+.in:hover {
+    transform: scale(1.05); /* para cuando pase el mouse*/
+    
+}
+.on:active{
+    transform: scale(0.96);   /* para cuando haga click*/
+    
+}
+.container1{
+  
+   width: 190px;
+   height: 200px;
+border: solid 2px coral;
+border-radius: 20px;
+position: fixed;
+right: 15px;
+display: flex;
+flex-direction: column;
+padding: 65px 0px 0px 50px;
+gap: 10px;
+margin-top: 20px;
+}
+#container1.dinero{
+    height: fit-content;
+    width: fit-content;
+   
+}
+.dinero{
+    color: rgb(204, 100, 62);
+   font-size: 20px;
+}
+.minador{
+ background-color: rgb(250, 135, 93);
+ color: aliceblue;
+ font-weight: 500;
+ padding: 7px;
+ border: none;
+border-radius: 10px;
+cursor: pointer;
+width: 90px;
+height: 35px;
+transition: all 0.4s ease;
+
+}
+.minador:hover {
+    transform: scale(1.1); /* para cuando pase el mouse*/
+    background-color: rgb(253, 110, 58);
+}
+.minador:active{
+    transform: scale(0.96);   /* para cuando haga click*/
+    background-color: coral;
+}
+
+.container2{
+   display: flex;
+   flex-direction: row;
+   gap: 40px;
+  flex-wrap: wrap;
+   margin-top: 20px;
+   padding: 50px;
+}
+
+.card{
+   
+   
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    padding-right: 60px;
+}
+.cardper{
+    background-color: #121419;
+    box-shadow: -4px 6px 5px rgb(17, 17, 17);
+   padding: 15px 15px;
+    border-radius: 15px;
+    height: 350px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.nombreper{
+ font-size: 21px;
+ margin-top: 10px;
+ color: coral;
+text-shadow: 4px 1px 2px black;
+}
+
+.animeper{
+color: coral;
+}
+.tradin{
+    display: flex;
+     gap: 110px;
+     margin-left: 15px;
+}
+.precioper{
+    font-weight: bold;
+    color: rgb(128, 128, 128);
+    margin-top: 10px;
+    text-shadow: 5px 1px 2px black;
+}
+.botoncom{
+    background-color: rgb(255, 255, 255);
+    border: solid 2px   rgb(119, 119, 119);
+    border-radius: 150px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: all 0.4s ease;
+    
+}
+.botoncom:hover {
+    transform: scale(1.1); /* para cuando pase el mouse*/
+}
+.botoncom:active{
+    transform: scale(0.96);   /* para cuando haga click*/
+}
+
+.imagenper{
+width: 85%;
+    height: 70%;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+    margin-left: 15px;
+    
+}
+.imagenper:hover {
+    transform: scale(1.05); /* para cuando pase el mouse*/
+}
+.imagenper:active{
+    transform: scale(0.96);   /* para cuando haga click*/
+}
+
+
+.inve{
+ background-color: #6e9cfdf6;
+ border: none;
+ border-radius: 30px;
+ width: 50px;
+ height: 50px;
+ position: fixed;
+ right: 35px;
+ bottom: 30px;
+ cursor: pointer;
+ font-size: 25px;
+ transition: all 0.5s ease
+}
+
+.inve:hover {
+    transform: scale(1.1); /* para cuando pase el mouse*/
+}
+.inve:active{
+    transform: scale(0.90);   /* para cuando haga click*/
+}
+
+.panelinventario{
+position: fixed;
+    top: 0;
+    right: -50%; 
+    width: 46%; 
+    height: 100%;
+    background: #6e9cfdf6;
+    color: white;
+    z-index: 1000;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.5);
+    overflow-y: auto;
+    transition: 0.4s ease-in-out; 
+}
+
+
+.panelinventario.activo {
+    right: 0;
+}
+
+.arribainventario{
+display: flex;
+    gap: 250px;
+height: 50px;
+    background-color: coral;
+    align-items: center;
+}
+.h2{
+    margin-left: 20px;
+}
+.car{
+    display: flex;
+    gap: 20px;
+    
+}
+.botoncerrar{
+background-color: transparent;
+ border: none;
+ border-radius: 30px;
+ width: 50px;
+ height: 50px;
+ cursor: pointer;
+ font-size: 25px;
+ transition: all 0.5s ease
+}
+.botoncerrar:hover {
+    transform: scale(1.1); /* para cuando pase el mouse*/
+}
+.botoncerrar:active{
+    transform: scale(0.80);   /* para cuando haga click*/
+}
+.overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 900;
+}
+
+.overlay.activo { display: block; }
+
+.elalert{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none; 
+    transition: opacity 0.3s ease;
+    z-index: 2000;
+}
+
+.contenidoalert{
+    background-color: #2f3542;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+.elalert.mostrar {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#botonaceptaralert {
+    background-color: rgb(255, 105, 50);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.perso{
+    display: flex;
+   flex-direction: row;
+   gap: 10px;
+ flex-wrap: wrap
+  
+}
+
+.cardd{
+
+color: white;
+    text-align: center;
+    margin-top: 40px;
+   margin-left: 20px;
+  text-shadow: 2px 2px 4px #2f3542;
+  width: 145px;
+}
+.imagenperr{
+width: 130px;
+    height: 150px;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+    margin-left: 15px;
+     box-shadow: -4px 5px 2px rgb(66, 140, 201);
+}
+.imagenperr:hover {
+    transform: scale(1.05); /* para cuando pase el mouse*/
+}
+.imagenperr:active{
+    transform: scale(0.96);   /* para cuando haga click*/
+}
+.nombreperr{
+ font-size: 20px;
+ margin-top: 10px;
+ color: coral;
+text-shadow: 1px 1px 2px black;
+
+}
+
+.vendido{
+    opacity: 0.5;
+    pointer-events: none;
+    position: absolute;
+    top: 20%;
+    left: 0;
+    width: 100%;
+    background: rgba(219, 47, 47, 0.8);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-weight: bold;
+    z-index: 10;
+    transform: rotate(-15deg) scale(1.1);
+}
+
+.agotado {
+    position: absolute;
+    top: 175px;
+    left: 135px;
+    transform: translate( -70px , -50px) rotate(-15deg);
+    background-color: rgba(255, 72, 0, 0.85);
+    color: white;
+    padding: 10px 20px;
+    font-weight: 900;
+    font-size: 20px;
+    border: 2px solid white;
+    pointer-events: none; 
+    z-index: 10;
+    white-space: nowrap;
+}
+
+
+@media (max-width: 768px) {
+    .container2 {
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+    }
+    .cardper {
+        width: 70%;
+        height: auto;
+    }
+    .card {
+        margin-top: 20px;
+    }
+    .til{
+        width: 30%;
+        font-size: 20px;
+    }
+    .imagenper{
+        width: 80%;
+
+    }
+    .botoncom{
+        transform: translateX(-43px);
+    }
+    .agotado{
+        transform: translate( -100px , -70px) rotate(-15deg);
+        width: 120px;
+    }
+    .arribainventario{
+        width: 250px;
+    }
+    .botoncerrar{
+        transform: translateX(-230px);
+    }
+}
